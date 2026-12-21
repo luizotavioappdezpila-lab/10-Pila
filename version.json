@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "1.0.06",
-  "apkUrl": "https://github.com/luizotavioappdezpila-lab/10-Pila/releases/download/1.0/10_Pila_1.0.06.apk",
+  "versionCode": 13,
+  "versionName": "1.0.08",
+  "apkUrl": "https://github.com/luizotavioappdezpila-lab/10-Pila/releases/download/1.0/10_Pila_1.0.08.apk",
   "changelog": "📺 Correção das categorias de séries e novelas, garantindo que as capas correspondam à categoria selecionada. 🎬 Melhorias na reprodução de filmes e séries com buffer inteligente de até 120 segundos, início rápido e redução de travamentos. 🚀 Otimização do desempenho em aparelhos mais antigos e TV Boxes. 🔄 Aprimoramento da reconexão automática em caso de instabilidade. 🛠️ Correções gerais de estabilidade e melhorias na experiência de navegação."
 }
